@@ -1,0 +1,18 @@
+# Go binaries
+server
+*.exe
+*.out
+
+# Environment & sensitive files
+.env
+
+# Logs
+*.log
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
